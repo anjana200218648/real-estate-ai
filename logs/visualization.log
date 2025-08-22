@@ -1,0 +1,4 @@
+2025-08-21 16:15:20,178 - WARNING - No data available for visualization
+2025-08-21 16:19:21,165 - INFO - Visualization charts generated successfully
+2025-08-21 16:32:03,603 - INFO - All price charts generated successfully
+2025-08-21 16:32:03,606 - ERROR - Error creating summary stats: no such function: MEDIAN

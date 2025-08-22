@@ -1,0 +1,4 @@
+2025-08-21 17:23:13,407 - ERROR - Error creating map: Custom tiles must have an attribution.
+2025-08-21 17:23:13,415 - ERROR - Error creating city comparison map: [Errno 2] No such file or directory: 'templates/maps/city_comparison_map.html'
+2025-08-22 13:24:44,033 - ERROR - Error creating map: Custom tiles must have an attribution.
+2025-08-22 13:24:44,045 - ERROR - Error creating city comparison map: [Errno 2] No such file or directory: 'templates/maps/city_comparison_map.html'
